@@ -10,7 +10,6 @@ namespace ConsoleApplication
     {
         static void Main(string[] args)
         {
-            //** while문 **
             var num = 1;
 
             //while(num < 10)
