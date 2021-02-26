@@ -11,7 +11,6 @@ namespace ConsoleApplication
     {
         static void Main(string[] args)
         {
-            //** if문 **
             var num = 1;
 
             Console.WriteLine("0 ~ 9 사이의 값을 입력 : ");
